@@ -1,0 +1,343 @@
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+    
+}
+
+
+.container{
+    max-width: 1920px;
+    height: 950px;
+    
+    
+    background-color: rebeccapurple;
+    background-image: url(https://assets.nflxext.com/ffe/siteui/vlv3/3e4bd046-85a3-40e1-842d-fa11cec84349/web/IN-en-20250818-TRIFECTA-perspective_4bd1b66d-bbb6-4bc6-ba8f-ecbba53a1278_large.jpg);
+    
+}
+  svg:not(:root) {
+    overflow: hidden;
+}
+
+.default-ltr-cache-1d568uk {
+    width: 9.25rem;
+    height: 2.5rem;
+    color: rgb(229, 9, 20);
+    margin-top: 30PX;
+    margin-left: 90PX;
+    fill: currentColor;
+    display: block;
+}
+.default-ltr-cache-xohhoj * {
+    box-sizing: border-box;
+}
+.input{
+    width: 100px;
+    height:40px;
+    margin-left: 1300px;
+    margin-top: 20px;
+    background-color: transparent;
+    color: white;
+    
+
+}
+
+.box{
+    width: 1900px;
+    height: 100px;
+    display: flex;
+    
+    display: flex;  
+}
+
+
+  
+.btn{
+    width: 100px;
+    height: 40px;
+    font-size: 20px;
+    color: white;
+    background-color: red;
+    border: none;
+    border-radius: 8px;
+    margin-top: 20px;
+    margin-left: 10px;
+ 
+}
+.container h2{
+    font-size: 90px;
+    color: white;
+    text-align: center;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 300px;
+}
+.container h3{
+    font-size: 30px;
+    color: white;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.container h4{
+    font-size: 20px;
+      color: white;
+    text-align: center;
+    margin-top: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;   
+}
+.tr{
+    width: 500px;
+    height: 50px;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.466);
+    font-size: 30px;
+    margin-left: 590px;
+    margin-top: 30px;
+    color: white;
+}
+.btn1{
+    width: 200px;
+    height: 50px;
+    font-size: 30px;
+    background-color: red;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-radius: 10px;
+    border: none;
+}
+.btn1:hover{
+    transform: scale(1.1);
+    transition: all 0.8s;
+    background-color: white;
+    color: red;
+    
+}
+
+
+.containerp{
+    max-width: 1920px;
+    height: 400px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.boxp{
+    width: 200px;
+    height: 300px;
+    
+    border-radius: 8px;
+    margin-top: 90px;
+    
+   
+}
+.boxp img{
+    width: 200px;
+    height: 300px;
+    border-radius: 8px;
+}
+.boxp img:hover{
+    transform: scale(1.1);
+    transition: all 0.9s;
+
+}
+.containerp h1{
+    color: white;
+    text-align: center;
+    margin-top: 30px;
+    font-size: 30px;
+}
+
+
+.containerp1{
+    max-width: 1920px;
+    height: 500px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.containerp1 h1{
+    color: white;
+    font-size: 30px;
+    margin-top: 30px;
+}
+
+.boxp1{
+    width: 280px;
+    height: 340px; 
+    background: linear-gradient(to bottom, #1a0b2e, #000000);
+        border-radius: 5px;
+    margin-top: 90px;
+}
+.boxp1 h1{
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 15px;
+}
+.boxp1 p{
+    font-size: 18px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 30px;
+    margin-left: 15px;
+}
+.boxp1 img{
+    margin-left: 180px;
+}
+
+.containernp{
+    max-width: 1920px;
+    height: 600px;
+    background-color: black;
+    
+}
+.containernp h1{
+    color: white;
+    font-size: 30px;
+    margin-left: 500px;
+}
+.boxnp{
+    width: 1200px;
+    height: 80px;
+    background-color: rgba(128, 128, 128, 0.527);
+   margin-left: 500px;
+   margin-top: 10px;
+   display:flex;
+   
+}
+.np{
+    font-size: 40px;
+    margin-top: 20px;
+    text-decoration: none;
+    color: white;
+}
+.np1{
+     font-size: 60px;
+    margin-left: 900px;
+    text-decoration: none;
+    color: white
+}
+.np11{
+       font-size: 60px;
+    margin-left: 830px;
+    text-decoration: none;
+    color: white
+}
+.np111{
+        font-size: 60px;
+    margin-left: 867px;
+    text-decoration: none;
+    color: white
+}
+
+.np1111{
+      font-size: 60px;
+    margin-left: 759px;
+    text-decoration: none;
+    color: white
+}
+.np12{
+        font-size: 60px;
+    margin-left: 670px;
+    text-decoration: none;
+    color: white
+}
+.boxnp:hover{
+    background-color: rgba(128, 128, 128, 0.76);
+}
+
+
+.containerp2{
+    max-width: 1920px;
+    height: 100px;
+    background-color: black;
+     display: flex;
+     flex-wrap: wrap;
+     
+   
+}
+.mqm{
+    color: white;
+    background-color: black;
+    text-align: center;
+    padding-top: 60px;
+    font-size: 20px;
+
+}
+
+.oooo{
+    width: 500px;
+    height: 50px;
+    margin-left: 550px;
+    margin-top: 10px;
+    font-size: 30px;
+    background-color: rgba(128, 128, 128, 0.192);
+    border: 1px solid gray;
+    border-radius: 10px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.nnnn{
+    width: 300px;
+    height: 50px;
+    font-size: 30px;
+    background-color: red;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    border: none;
+    margin-left: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+.nnnn:hover{
+    background-color: white;
+    color: red;
+    transform: scale(1.1);
+    transition: all 0.9s;
+   
+}
+
+.containerp3{
+    max-width: 1920px;
+    height:660px;
+    background-color: black;
+    display: flex;
+    flex-wrap: wrap;
+}
+.containerp3 h1{
+    color:gray;
+    font-size: 20px;
+    border-bottom: 1px solid gray;
+    height: 25px;
+    margin-left: 300px;
+    margin-top: 50px;
+}
+.boxp3{
+    width: 200px;
+    height: 200px;
+    background-color: transparent;
+    margin-top: 100px;
+    margin-right: 90px;
+    font-size: 20px;
+  
+}
+.boxp3 a{
+    text-decoration: none;
+    color: gray;
+    font-family: Arial, Helvetica, sans-serif;
+    border-bottom: 1px solid gray;
+}
+.boxp33{
+    width: 1220px;
+    height: 30px;
+    background-color: transparent;
+    margin-left: 600px;
+}
+.boxp33 a{
+    text-decoration: none;
+    color: gray;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
